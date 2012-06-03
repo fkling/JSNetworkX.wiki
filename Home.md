@@ -6,7 +6,7 @@ JSNetworkX allows you to build, process and analyze graphs in JavaScript. It can
 
 - [Usage](https://github.com/fkling/JSNetworkX/wiki/Usage)
 - [Differences between the Python and JavaScript implementations (you should read this!)](https://github.com/fkling/JSNetworkX/wiki/Differences-between-Python-and-JavaScript)
-- [How to draw graphs with JSNetworkX](Drawing graphs)
+- [How to draw graphs with JSNetworkX](Drawing-graphs)
 - [Examples](http://felix-kling.de/JSNetworkX/examples/)
 
 
