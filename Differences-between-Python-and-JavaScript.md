@@ -29,44 +29,56 @@ Such an object is returned by each graph method which is supposed to return a ge
 
 Using JSNetworkX' `forEach`:
 
-    jsnx.forEach(G.nodes_iter(), function(node) {
-        console.log(node);
-    });
+```javascript
+jsnx.forEach(G.nodes_iter(), function(node) {
+    console.log(node);
+});
+```
 
 Using a `for` loop:
 
-    // jsnx.sentinelIterator wraps an iterator to return a sentinel value instead of throw a StopIteraton expecption
-    var gen = jsnx.SentinelIterator(G.nodes_iter(), null);
-    for(var node = gen.next(); node !== null; node = gen.next()) {
-        console.log(node);
-    }
-
+```js
+// jsnx.sentinelIterator wraps an iterator to return a sentinel value instead of throw a StopIteraton expecption
+var gen = jsnx.SentinelIterator(G.nodes_iter(), null);
+for(var node = gen.next(); node !== null; node = gen.next()) {
+    console.log(node);
+}
+```
 
 ## Keyword arguments
 
 JavaScript only provides positional arguments. In keys a method acceptes a variable number of keyword arguments, a dictionary (object) has to be passed instead.  
 For example, adding a node with data:
 
-    G.add_node('foo', data=42)
+```js
+G.add_node('foo', data=42)
+```
 
 becomes
 
-    G.add_node('foo', {data: 42});
-
+```js
+G.add_node('foo', {data: 42});
+```
 ## Optional arguments
 
 Some methods have one or more optional arguments. In Python one can simply use keyword arguments to pass the desired arguments. In JSNetworkX, optional arguments can be omitted, as long as the arguments are of different types and therefore distinguishable.
 
 For example, this is ok:
 
-    // Python: G.edges(data=true)
-    G.edges(true);
+```js
+// Python: G.edges(data=true)
+G.edges(true);
+```
 
 but this is ambigious:
 
-    // Python: G.degree(weight='weight')
-    G.degree('weight'); // get node with name 'weight' or is the weight attribute name 'weight' ?
+```js
+// Python: G.degree(weight='weight')
+G.degree('weight'); // get node with name 'weight' or is the weight attribute name 'weight' ?
+```
 
 In this case we decided to interpret the argument as node name. To set the `weight` attribute name and get all nodes, `null` or `undefined` has to be passed as first argument:
 
-    G.degree(null, 'weight');
+```js
+G.degree(null, 'weight');
+```
