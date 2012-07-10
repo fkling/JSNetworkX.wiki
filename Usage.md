@@ -1,7 +1,7 @@
 JSNetworkX provides the same interface as the original NetworkX library. All
 functions and classes are available under the `jsnx` namespace. [Download `jsnetwork.js`](https://github.com/fkling/JSNetworkX/blob/master/jsnetworkx.js) and include it in your page:
 
-```js
+```html
 <script src="jsnetworkx.js"></script>
 ```
 
