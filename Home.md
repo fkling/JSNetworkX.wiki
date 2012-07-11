@@ -44,6 +44,6 @@ The development for JSNetworkX has just started, the rough roadmap is as follows
 The code is scattered with using bracket notation to access properties (`foo['bar']`) instead of dot notation (`foo.bad`). This is ugly, I know. But it is necessary to make the code work well with the Closure Compiler in advanced mode. This mode drastically reduces the file size.
 
 ### Build instructions
-To build the library on your own you need ant. ant compile will download all necessary dependencies (Closure library and compiler) and compile the files.
+To build the library on your own you will need [`ant`](http://ant.apache.org/). `ant compile` will download all necessary dependencies (Closure library and compiler) and compile the files.
 
-You can run test either on the uncompiled or compiled code (SpecRunner.html and SpecRunner_compiled.htm respectively). To run the compiled test, you have to build a special test version with ant test_compile, which just adds some helper functions and creates an easier to read version of the compiled code.
+You can run test either on the uncompiled or compiled code (SpecRunner.html and SpecRunner_compiled.htm respectively). To run the compiled test, you have to build a special test version with `ant test_compile`, which just adds some helper functions and creates an more readable version of the compiled code.
