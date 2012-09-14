@@ -46,4 +46,7 @@ The code is scattered with using bracket notation to access properties (`foo['ba
 ### Build instructions
 To build the library on your own you will need [`ant`](http://ant.apache.org/). `ant compile` will download all necessary dependencies (Closure library and compiler) and compile the files.
 
-You can run test either on the uncompiled or compiled code (SpecRunner.html and SpecRunner_compiled.htm respectively). To run the compiled test, you have to build a special test version with `ant test_compile`, which just adds some helper functions and creates an more readable version of the compiled code.
+### Tests
+You can run test either on the uncompiled or compiled code. For uncompiled code, simply run `ant prepare.test`, which will create a file `SpecRunner.html` that can be opened in the browser. `prepare.test` will run `tools/test_collect.py` which walks through the source and collect all test case files.
+
+To run the compiled test you have to build a special test version with `ant test_compile` (which in turn calls `ant prepare.test` itself). It adds some helper functions and creates a more readable version of the compiled code.
