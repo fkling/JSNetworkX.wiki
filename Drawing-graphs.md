@@ -1,4 +1,4 @@
-**Important:** The API for visualization is in a very early stage and it is likely to change in future versions.
+**Important:** The API for the visualization is in a very early stage and it is likely to change in future versions.
 
 
 ***
