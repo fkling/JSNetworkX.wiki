@@ -1,3 +1,8 @@
+**Important:** The API for visualization is in a very early stage and it is likely to change in future versions.
+
+
+***
+
 One of the main features of JSNetworkX is to easily draw graphs on a web page. In order to draw a graph, you need to include the latest version of the [D3.js library](http://d3js.org/).
 
 Graphs are drawn using the [force layout](https://github.com/mbostock/d3/wiki/Force-Layout). Other layouts to choose from might be added in the future.
