@@ -15,9 +15,9 @@ The three arguments are:
 
 - `G`: The graph to draw
 - `options`: An object with layout and style settings (see below)
-- `bind`: A boolean, indicating whether changes to G (like adding, removing nodes) should be directly reflected in the visualisation.
+- `bind`: A boolean, indicating whether changes to G (like adding, removing nodes) should be directly reflected in the visualization.
 
-[Have a look at how the examples are drawn](http://felix-kling.de/JSNetworkX/examples/).
+[Have a look at how the examples are drawn](http://felix-kling.de/JSNetworkX/examples.html). The ["Getting Started"](http://felix-kling.de/JSNetworkX/getting_started.html) page also has a section about [drawing](http://felix-kling.de/JSNetworkX/getting_started.html#drawing).
 
 ### Drawing options
 
